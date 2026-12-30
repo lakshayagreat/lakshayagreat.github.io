@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshaya Sharma, DevOps Engineer</title>
+<meta name="description" content="Lakshaya Sharma is an Associate DevOps Engineer in New Delhi. CI/CD pipelines, Infrastructure as Code with Terraform, Docker, Kubernetes (Amazon EKS) and AWS cloud projects.">
+<meta property="og:title" content="Lakshaya Sharma, Associate DevOps Engineer">
+<meta property="og:description" content="CI/CD pipelines, Terraform, Docker, Kubernetes and AWS projects, with a small cluster you can run in the browser.">
+<meta property="og:image" content="https://lakshayagreat.github.io/images/social.png">
+<meta property="og:url" content="https://lakshayagreat.github.io/">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="wrap" id="top">
+  <a class="name" href="#top">Lakshaya Sharma</a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#incidents">Incidents</a>
+    <a href="#stack">Stack</a>
+    <a href="#play">Play</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div class="intro">
+      <p class="role">Associate DevOps Engineer, New Delhi</p>
+      <h1>I automate the path from git push to a running app on AWS.</h1>
+      <p class="lead">CI/CD pipelines, Infrastructure as Code with Terraform, and containers on Kubernetes. Still learning, one tool and one project at a time.</p>
+      <p class="buttons">
+        <a class="button" href="#projects">See my projects</a>
+        <a class="button line" href="https://github.com/lakshayagreat">GitHub</a>
+        <a class="button line" href="https://www.linkedin.com/in/lakshayasharma-devops/">LinkedIn</a>
+      </p>
+    </div>
+
+    <div class="lab" id="lab">
+      <svg id="cluster" viewBox="-316 -92 632 430" role="img" aria-label="A small simulated Kubernetes cluster. Three nodes run pods and a load balancer sends requests to them."></svg>
+      <dl class="stats">
+        <div><dt>Version</dt><dd id="s-version">v1</dd></div>
+        <div><dt>Pods ready</dt><dd id="s-ready">6/6</dd></div>
+        <div><dt>Requests served</dt><dd id="s-served">0</dd></div>
+        <div><dt>Failed</dt><dd id="s-failed">0</dd></div>
+      </dl>
+    </div>
+
+    <section class="terminal" aria-label="Terminal for the cluster">
+      <div class="keys" id="keys"></div>
+      <div class="screen" id="screen" role="log" tabindex="0" aria-label="Terminal output">
+        <p class="hint">This cluster is a simulation that runs in your browser. Deploy a new version, or tap a pod to delete it and watch Kubernetes replace it.</p>
+      </div>
+      <form class="prompt" id="prompt">
+        <label for="command">$</label>
+        <input id="command" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" placeholder="kubectl get pods, or help">
+      </form>
+    </section>
+  </div>
+</section>
+
+<section class="wrap about" id="about">
+  <figure class="me">
+    <img src="images/lakshaya.webp" width="720" height="855" loading="lazy" alt="Portrait of Lakshaya Sharma">
+    <figcaption><span>pod/lakshaya</span><span class="up">Running</span></figcaption>
+  </figure>
+  <div>
+    <h2>Hi, I'm Lakshaya</h2>
+    <p class="lead">I'm an Associate DevOps Engineer from New Delhi. I started with data and web development, and moved to DevOps because I enjoy turning manual work into something that runs by itself.</p>
+    <p class="lead">I learn by building. I deploy real apps on AWS, break things, and write down how I fixed them.</p>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>New Delhi, India</dd></div>
+      <div><dt>Studied</dt><dd>B.Tech in Computer Science (AI/ML)</dd></div>
+      <div><dt>Building now</dt><dd>DeskOps on Amazon EKS</dd></div>
+      <div><dt>Learning now</dt><dd>Prometheus, Grafana, Ansible, Argo CD</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Projects</h2>
+  <p class="note">Personal projects, built to learn by doing. Each one has its code on GitHub.</p>
+
+  <div class="graph">
+    <article class="commit">
+      <p class="msg"><b>feat(deskops)</b> in progress</p>
+      <h3>DeskOps: IT ticketing platform on Kubernetes</h3>
+      <ol class="flow" aria-label="How a change reaches DeskOps">
+        <li><img src="images/tools/git.svg" alt="" width="34" height="34"><b>git push</b><span>Code on GitHub</span></li>
+        <li><img src="images/tools/githubactions.svg" alt="" width="34" height="34"><b>GitHub Actions</b><span>Build and Trivy scan</span></li>
+        <li><img src="images/tools/docker.svg" alt="" width="34" height="34"><b>Amazon ECR</b><span>Docker images</span></li>
+        <li><img src="images/tools/kubernetes.svg" alt="" width="34" height="34"><b>Amazon EKS</b><span>Rolling update</span></li>
+        <li><img src="images/tools/postgresql.svg" alt="" width="34" height="34"><b>PostgreSQL</b><span>Daily backup to S3</span></li>
+      </ol>
+      <div class="cols">
+        <ul>
+          <li><b>Infrastructure as Code:</b> Terraform modules for the VPC, EKS cluster, ECR, IAM roles and monitoring.</li>
+          <li><b>CI/CD pipeline:</b> GitHub Actions builds, scans and pushes the images, then deploys them to EKS.</li>
+        </ul>
+        <ul>
+          <li><b>Backup and recovery:</b> a Kubernetes CronJob backs up PostgreSQL to S3 every day, with a tested restore workflow.</li>
+          <li><b>Alerting:</b> risky AWS actions, such as deleting a cluster, are caught by CloudTrail and EventBridge.</li>
+        </ul>
+      </div>
+      <p class="small">A learning project. I use AI tools for guidance and troubleshooting.</p>
+      <p><a class="more" href="https://github.com/lakshayagreat/DeskOps">View DeskOps on GitHub</a></p>
+    </article>
+
+    <article class="commit">
+      <p class="msg"><b>feat(todo-app)</b> deployed, then torn down to avoid AWS costs</p>
+      <h3>Todo App: CI/CD to AWS ECS Fargate</h3>
+      <div class="split">
+        <div class="shots">
+          <img src="images/todo-app.webp" width="1200" height="571" loading="lazy" alt="The Todo App running on AWS">
+          <img src="images/pipeline.webp" width="1200" height="563" loading="lazy" alt="A GitHub Actions run where every deploy step succeeded">
+        </div>
+        <ul>
+          <li><b>Continuous deployment:</b> every push to main builds a Docker image and updates the ECS service.</li>
+          <li><b>High availability:</b> a load balancer in front of the containers, across two Availability Zones.</li>
+          <li><b>Terraform:</b> the whole AWS setup can be removed and created again.</li>
+          <li><b>Security:</b> GitHub OIDC instead of stored AWS keys, and least-privilege IAM for the app.</li>
+          <li><b>Stack:</b> React, Node.js, DynamoDB, CloudWatch logs.</li>
+        </ul>
+      </div>
+      <p><a class="more" href="https://github.com/lakshayagreat/todo-node-aws">View Todo App on GitHub</a></p>
+    </article>
+
+    <article class="commit">
+      <p class="msg"><b>chore</b> smaller builds</p>
+      <h3>More projects</h3>
+      <div class="cards">
+        <div>
+          <img src="images/velocity.webp" width="800" height="450" loading="lazy" alt="Velocity website showing supercars">
+          <h4>Velocity</h4>
+          <p>Static website. GitHub Actions checks every link and image, then deploys it.</p>
+          <p><a class="more" href="https://lakshayagreat.github.io/Static-velocity-site/">Open the site</a> <a class="more" href="https://github.com/lakshayagreat/Static-velocity-site">Code</a></p>
+        </div>
+        <div>
+          <img src="images/weather.webp" width="600" height="480" loading="lazy" alt="Weather app showing sample weather for Noida">
+          <h4>Weather App</h4>
+          <p>Django app with automated tests, a Docker image, a health check and a Jenkins pipeline file.</p>
+          <p><a class="more" href="https://github.com/lakshayagreat/Django-weather-app">Code</a></p>
+        </div>
+        <div>
+          <img src="images/amplify-todo.webp" width="700" height="460" loading="lazy" alt="Todo list with sample data">
+          <h4>Amplify Todo</h4>
+          <p>Serverless React app on AWS Amplify, with Cognito login and private data for each user.</p>
+          <p><a class="more" href="https://github.com/lakshayagreat/amplify-vite-react-template">Code</a></p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="gold" id="incidents">
+  <div class="wrap">
+    <h2>Incident reports</h2>
+    <p class="note">Real problems from my projects, and what each one taught me.</p>
+    <div class="three">
+      <article>
+        <p class="state">Resolved</p>
+        <h3>The deploy could not find the right image</h3>
+        <dl>
+          <dt>Root cause</dt><dd>Amazon ECR also held images without a tag, and they broke the step that looks up the newest one.</dd>
+          <dt>Fix</dt><dd>Rewrote the lookup with jq to skip untagged images and pick the newest one built from a commit.</dd>
+          <dt>Learnt</dt><dd>Check what an API really returns before building on it.</dd>
+        </dl>
+      </article>
+      <article>
+        <p class="state">Resolved</p>
+        <h3>Todos disappeared after every deployment</h3>
+        <dl>
+          <dt>Root cause</dt><dd>The app kept its data in memory, so each new container started empty.</dd>
+          <dt>Fix</dt><dd>Moved the data to DynamoDB, with only the permissions the app needs.</dd>
+          <dt>Learnt</dt><dd>Containers come and go, so data has to live outside them.</dd>
+        </dl>
+      </article>
+      <article>
+        <p class="state">Resolved</p>
+        <h3>Nothing proved that the backups worked</h3>
+        <dl>
+          <dt>Root cause</dt><dd>Daily backups were running, but that did not show they could be restored.</dd>
+          <dt>Fix</dt><dd>Added a workflow that finds the backup, restores it and checks the tables.</dd>
+          <dt>Learnt</dt><dd>Test the restore, not only the backup.</dd>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="stack">
+  <h2>My DevOps stack</h2>
+  <div class="board">
+    <div>
+      <h3><i class="dot"></i>Used in my projects</h3>
+      <ul class="tiles">
+        <li><img src="images/tools/aws.svg" alt="" width="40" height="40"><b>AWS</b><span>EKS, ECS Fargate, ECR, VPC, IAM, S3, DynamoDB, ALB, CloudWatch, CloudTrail, SNS</span></li>
+        <li><img src="images/tools/terraform.svg" alt="" width="40" height="40"><b>Terraform</b><span>Infrastructure as Code, modules</span></li>
+        <li><img src="images/tools/kubernetes.svg" alt="" width="40" height="40"><b>Kubernetes</b><span>Container orchestration on EKS</span></li>
+        <li><img src="images/tools/docker.svg" alt="" width="40" height="40"><b>Docker</b><span>Containerization</span></li>
+        <li><img src="images/tools/githubactions.svg" alt="" width="40" height="40"><b>GitHub Actions</b><span>CI/CD, OIDC, image scanning</span></li>
+        <li><img src="images/tools/jenkins.svg" alt="" width="40" height="40"><b>Jenkins</b><span>Pipeline as code</span></li>
+        <li><img src="images/tools/linux.webp" alt="" width="40" height="40"><b>Linux</b><span>Command line, shell</span></li>
+        <li><img src="images/tools/python.svg" alt="" width="40" height="40"><b>Python</b><span>Scripting, plus SQL</span></li>
+        <li><img src="images/tools/git.svg" alt="" width="40" height="40"><b>Git</b><span>Version control, GitHub, GitLab</span></li>
+      </ul>
+    </div>
+    <div class="learning">
+      <h3><i class="dot spin"></i>Learning now</h3>
+      <ul>
+        <li><img src="images/tools/prometheus.svg" alt="" width="40" height="40"><div><b>Prometheus</b><span>Monitoring: metrics and alert rules</span></div></li>
+        <li><img src="images/tools/grafana.svg" alt="" width="40" height="40"><div><b>Grafana</b><span>Observability: dashboards</span></div></li>
+        <li><img src="images/tools/ansible.svg" alt="" width="40" height="40"><div><b>Ansible</b><span>Configuration management</span></div></li>
+        <li><img src="images/tools/argocd.svg" alt="" width="40" height="40"><div><b>Argo CD</b><span>GitOps for Kubernetes</span></div></li>
+        <li><img src="images/tools/helm.svg" alt="" width="40" height="40"><div><b>Helm</b><span>Packaging Kubernetes apps</span></div></li>
+      </ul>
+      <p class="small">I am still working on these. They move to the other list once I have used them in a project.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="play">
+  <h2>Look around, or play</h2>
+  <div class="playground">
+    <section class="terminal shell" aria-label="Terminal about me">
+      <div class="bar"><i></i><i></i><i></i><span>lakshaya@portfolio</span></div>
+      <div class="screen" id="me-screen" role="log" tabindex="0" aria-label="Terminal output">
+        <p class="cmd">whoami</p>
+        <p>Lakshaya Sharma, Associate DevOps Engineer</p>
+        <p class="cmd">ls projects</p>
+        <p class="names"><span>deskops</span> <span>todo-app</span> <span>velocity</span> <span>weather-app</span> <span>amplify-todo</span></p>
+        <p class="hint">Tap a command below, or type your own.</p>
+      </div>
+      <form class="prompt" id="me-prompt">
+        <label for="me-command">$</label>
+        <input id="me-command" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" placeholder="type help">
+      </form>
+      <div class="keys" id="me-keys"></div>
+    </section>
+
+    <section class="game" aria-label="Pipeline snake game">
+      <div class="top"><h3>Pipeline snake</h3><p><span id="g-score">0</span>/14 tools, best <span id="g-best">0</span></p></div>
+      <div class="field">
+        <canvas id="g-canvas" width="640" height="640" role="img" aria-label="Snake game board"></canvas>
+        <div class="over" id="g-over">
+          <p id="g-title">Collect all 14 tools to ship the release</p>
+          <p id="g-text">Steer with the arrow keys, a swipe or the buttons. Avoid the red bugs and your own tail.</p>
+          <button type="button" id="g-play">Play</button>
+        </div>
+      </div>
+      <p class="log" id="g-log" aria-live="polite">Next up: your first tool</p>
+      <div class="pad" aria-label="Steering">
+        <button type="button" data-dir="left" aria-label="Left">←</button>
+        <button type="button" data-dir="up" aria-label="Up">↑</button>
+        <button type="button" data-dir="down" aria-label="Down">↓</button>
+        <button type="button" data-dir="right" aria-label="Right">→</button>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="wrap" id="experience">
+  <h2>Experience and education</h2>
+  <ol class="time">
+    <li><span>Aug 2026 to present</span><div><b>Associate DevOps Engineer</b>Solutionara Private Limited</div></li>
+    <li><span>Aug to Sep 2025</span><div><b>Data Analysis Intern (Virtual)</b>Codveda Technologies</div></li>
+    <li><span>Jun to Sep 2024</span><div><b>Frontend Developer Intern</b>All Things Flair, Delhi</div></li>
+    <li><span>Oct 2022 to Jan 2023</span><div><b>IoT Intern</b>Dysmech Computancy Services Ltd.</div></li>
+    <li><span>2022 to 2026</span><div><b>B.Tech, Computer Science (AI/ML)</b>Ganga Institute of Technology and Management (MDU)</div></li>
+  </ol>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Want to talk about AWS, Kubernetes or CI/CD?</h2>
+    <p class="mail"><a href="mailto:lakshaya.sharma.dev@gmail.com">lakshaya.sharma.dev@gmail.com</a></p>
+    <p class="buttons">
+      <a class="button" href="https://www.linkedin.com/in/lakshayasharma-devops/">Message me on LinkedIn</a>
+      <a class="button line" href="https://github.com/lakshayagreat">See my GitHub</a>
+    </p>
+    <p class="small">Built with HTML, CSS and JavaScript. Hosted on GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="snake.js"></script>
+</body>
+</html>
